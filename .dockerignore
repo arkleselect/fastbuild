@@ -1,0 +1,58 @@
+# FastBuild 项目 Docker 忽略文件
+
+# Git 相关
+.git
+.gitignore
+.gitattributes
+
+# 文档
+*.md
+!README.md
+
+# IDE 配置
+.idea
+.vscode
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 测试相关
+test/
+tests/
+*.test.*
+*.spec.*
+
+# 构建产物（Docker 构建时会重新构建）
+target/
+dist/
+build/
+node_modules/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 其他
+*.swp
+*.swo
+*~
+
