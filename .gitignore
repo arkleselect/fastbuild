@@ -1,126 +1,126 @@
-# # FastBuild 项目根目录 .gitignore
+# FastBuild 项目根目录 .gitignore
 
-# # ====================
-# # 通用忽略项
-# # ====================
+# ====================
+# 通用忽略项
+# ====================
 
-# # 操作系统文件
-# .DS_Store
-# .DS_Store?
-# ._*
-# .Spotlight-V100
-# .Trashes
-# ehthumbs.db
-# Thumbs.db
-# desktop.ini
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
 
-# # IDE 配置文件
-# .idea/
-# .vscode/
-# *.swp
-# *.swo
-# *~
-# .project
-# .classpath
-# .settings/
-# *.iml
-# *.ipr
-# *.iws
+# IDE 配置文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.iml
+*.ipr
+*.iws
 
-# # 日志文件
-# *.log
-# logs/
-# *.log.*
+# 日志文件
+*.log
+logs/
+*.log.*
 
-# # 临时文件
-# *.tmp
-# *.temp
-# *.bak
-# *.cache
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.cache
 
-# # 环境变量文件（保留示例文件）
-# .env
-# .env.local
-# .env.*.local
-# !.env.example
+# 环境变量文件（保留示例文件）
+.env
+.env.local
+.env.*.local
+!.env.example
 
-# # ====================
-# # 后端 (FastBuild) 相关
-# # ====================
+# ====================
+# 后端 (FastBuild) 相关
+# ====================
 
-# # Maven
-# FastBuild/target/
-# FastBuild/.mvn/
-# FastBuild/mvnw
-# FastBuild/mvnw.cmd
+# Maven
+FastBuild/target/
+FastBuild/.mvn/
+FastBuild/mvnw
+FastBuild/mvnw.cmd
 
-# # 编译文件
-# FastBuild/**/*.class
-# FastBuild/**/*.jar
-# FastBuild/**/*.war
+# 编译文件
+FastBuild/**/*.class
+FastBuild/**/*.jar
+FastBuild/**/*.war
 
-# # Spring Boot
-# FastBuild/application-local.yml
-# FastBuild/application-*.yml
-# !FastBuild/application.yml
-# !FastBuild/application-dev.yml
-# !FastBuild/application-test.yml
-# !FastBuild/application-prod.yml
-# !FastBuild/application.example.yml
+# Spring Boot
+FastBuild/application-local.yml
+FastBuild/application-*.yml
+!FastBuild/application.yml
+!FastBuild/application-dev.yml
+!FastBuild/application-test.yml
+!FastBuild/application-prod.yml
+!FastBuild/application.example.yml
 
-# # ====================
-# # 前端 (fastbuild-fro) 相关
-# # ====================
+# ====================
+# 前端 (fastbuild-fro) 相关
+# ====================
 
-# # Node.js
-# fastbuild-fro/node_modules/
-# fastbuild-fro/.pnp
-# fastbuild-fro/.pnp.js
-# fastbuild-fro/.yarn/
-# fastbuild-fro/.yarn/cache
-# fastbuild-fro/.yarn/unplugged
-# fastbuild-fro/.yarn/build-state.yml
-# fastbuild-fro/.yarn/install-state.gz
+# Node.js
+fastbuild-fro/node_modules/
+fastbuild-fro/.pnp
+fastbuild-fro/.pnp.js
+fastbuild-fro/.yarn/
+fastbuild-fro/.yarn/cache
+fastbuild-fro/.yarn/unplugged
+fastbuild-fro/.yarn/build-state.yml
+fastbuild-fro/.yarn/install-state.gz
 
-# # 构建输出
-# fastbuild-fro/dist/
-# fastbuild-fro/dist-ssr/
-# fastbuild-fro/build/
-# fastbuild-fro/.output/
+# 构建输出
+fastbuild-fro/dist/
+fastbuild-fro/dist-ssr/
+fastbuild-fro/build/
+fastbuild-fro/.output/
 
-# # 测试覆盖率
-# fastbuild-fro/coverage/
-# fastbuild-fro/.nyc_output/
+# 测试覆盖率
+fastbuild-fro/coverage/
+fastbuild-fro/.nyc_output/
 
-# # 缓存
-# fastbuild-fro/.cache/
-# fastbuild-fro/.vite/
-# fastbuild-fro/.eslintcache
-# fastbuild-fro/*.tsbuildinfo
+# 缓存
+fastbuild-fro/.cache/
+fastbuild-fro/.vite/
+fastbuild-fro/.eslintcache
+fastbuild-fro/*.tsbuildinfo
 
-# # 环境变量
-# fastbuild-fro/.env
-# fastbuild-fro/.env.local
-# fastbuild-fro/.env.*.local
-# !fastbuild-fro/.env.example
+# 环境变量
+fastbuild-fro/.env
+fastbuild-fro/.env.local
+fastbuild-fro/.env.*.local
+!fastbuild-fro/.env.example
 
-# # ====================
-# # Docker 相关
-# # ====================
+# ====================
+# Docker 相关
+# ====================
 
-# # Docker 构建缓存
-# .dockerignore.local
+# Docker 构建缓存
+.dockerignore.local
 
-# # ====================
-# # 其他
-# # ====================
+# ====================
+# 其他
+# ====================
 
-# # 备份文件
-# *.backup
-# *.old
+# 备份文件
+*.backup
+*.old
 
-# # 压缩文件（可选，根据项目需要）
-# # *.zip
-# # *.tar.gz
-# # *.rar
+# 压缩文件（可选，根据项目需要）
+# *.zip
+# *.tar.gz
+# *.rar
 
